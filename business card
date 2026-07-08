@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>신경임 명함 · 글로컬여성커뮤니티</title>
+<style>
+  :root{
+    --ink:#241b2e;
+    --plum:#4a2545;
+    --plum-deep:#2c1330;
+    --gold:#c9a24b;
+    --gold-soft:#e9d9b0;
+    --paper:#f6f1ea;
+    --line:rgba(36,27,46,0.14);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:28px;
+    padding:48px 20px;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(201,162,75,0.10), transparent 45%),
+      radial-gradient(circle at 85% 80%, rgba(74,37,69,0.10), transparent 50%),
+      var(--paper);
+    font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo",sans-serif;
+    color:var(--ink);
+  }
+  .card{
+    position:relative;
+    width:340px;
+    aspect-ratio: 85 / 50;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 22px 46px rgba(44,19,48,0.22), 0 2px 6px rgba(44,19,48,0.10);
+  }
+  .front{
+    background: linear-gradient(135deg, var(--plum-deep) 0%, var(--plum) 62%, #5c3155 100%);
+    color:#f4ece5;
+    padding:26px 26px 20px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+  }
+  .front::before{
+    content:"";
+    position:absolute;
+    right:-38px; top:-38px;
+    width:150px; height:150px;
+    border-radius:50%;
+    border:1.5px solid rgba(233,217,176,0.35);
+  }
+  .front::after{
+    content:"";
+    position:absolute;
+    right:-8px; top:22px;
+    width:100px; height:100px;
+    border-radius:50%;
+    border:1.5px solid rgba(233,217,176,0.55);
+  }
+  .eyebrow{
+    font-size:10.5px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--gold-soft);
+    font-weight:600;
+  }
+  .name-block{ margin-top:4px; }
+  .name-ko{
+    font-size:27px;
+    font-weight:800;
+    letter-spacing:-0.01em;
+    line-height:1.15;
+  }
+  .role{
+    margin-top:6px;
+    font-size:13px;
+    font-weight:500;
+    color:#e7d9e5;
+  }
+  .org-line{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--gold-soft);
+    z-index:1;
+  }
+  .mark{
+    width:20px; height:20px;
+    border-radius:50%;
+    border:1.4px solid var(--gold-soft);
+    display:flex; align-items:center; justify-content:center;
+    font-size:10px; font-weight:800;
+    flex:none;
+  }
+  .back{
+    background:var(--paper);
+    padding:26px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    gap:11px;
+    border:1px solid var(--line);
+  }
+  .contact-row{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    font-size:13px;
+  }
+  .contact-label{
+    width:44px;
+    flex:none;
+    font-size:10px;
+    letter-spacing:.14em;
+    color:var(--plum);
+    font-weight:700;
+    text-transform:uppercase;
+  }
+  .contact-value{
+    color:var(--ink);
+    font-weight:500;
+    letter-spacing:-0.01em;
+    word-break:break-all;
+  }
+  .back .divider{
+    height:1px;
+    background:var(--line);
+    margin:2px 0 4px;
+  }
+  .back .footer-org{
+    font-size:11px;
+    color:var(--plum);
+    font-weight:700;
+    letter-spacing:.01em;
+  }
+</style>
+</head>
+<body>
+
+  <div class="card front">
+    <div>
+      <div class="eyebrow">Glocal Women's Community</div>
+      <div class="name-block">
+        <div class="name-ko">신경임</div>
+        <div class="role">사무국장</div>
+      </div>
+    </div>
+    <div class="org-line">
+      <span class="mark">G</span>
+      <span>글로컬여성커뮤니티</span>
+    </div>
+  </div>
+
+  <div class="card back">
+    <div class="contact-row">
+      <span class="contact-label">Tel</span>
+      <span class="contact-value">010-3455-2191</span>
+    </div>
+    <div class="contact-row">
+      <span class="contact-label">Email</span>
+      <span class="contact-value">splodge2@naver.com</span>
+    </div>
+    <div class="contact-row">
+      <span class="contact-label">Web</span>
+      <span class="contact-value">glocalwc.net</span>
+    </div>
+    <div class="divider"></div>
+    <div class="footer-org">글로컬여성커뮤니티 · 사무국장 신경임</div>
+  </div>
+
+</body>
+</html>
